@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="logo">Portfolio</a>
+        <i id="menu-icon" class="fas fa-bars"></i>
+        <ul>
+            <li class="active"><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="Login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <!-- Background Bars Animation -->
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-info">
+            <h1>Adrian Torrente</h1>
+            <h2>I'm a 
+                <span style="--i:4;" data-text="Developer">Developer</span>
+                <span style="--i:3;" data-text="Entrepreneur">Entrepreneur</span>
+                <span style="--i:2;" data-text="Content Creator">Content Creator</span>
+                <span style="--i:1;" data-text="Gamer">Gamer</span>
+            </h2>
+            <p>A Bachelor of Science in Information Technology Student currently in my freshmen year and humbly learning and expanding my knowledge in terms of technology.</p>
+            <div class="btn-sci">
+                <a href="#" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="torrente.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="home" id="about">
+        <div class="home-info">
+            <h1>About Me</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, officia. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reprehenderit, eaque!</p>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="torrente.jpg" alt="About Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-header">
+            <h1>My Projects</h1>
+            <p>Here are some of my recent projects with descriptions.</p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card" style="--i:1;">
+                <div class="project-img">
+                    <img src="coming soon.jpg" alt="Project 1">
+                </div>
+                <p>Project 1: Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" style="--i:2;">
+                <div class="project-img">
+                    <img src="coming soon.jpg" alt="Project 2">
+                </div>
+                <p>Project 2: Quidem, officia. Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" style="--i:3;">
+                <div class="project-img">
+                    <img src="coming soon.jpg" alt="Project 3">
+                </div>
+                <p>Project 3: Reprehenderit, eaque! Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card" style="--i:4;">
+                <div class="project-img">
+                    <img src="coming soon.jpg" alt="Project 4">
+                </div>
+                <p>Project 4: Magnam, ratione. Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="section-header">
+            <h1>Contact Me</h1>
+            <p>Feel free to get in touch by filling the form below.</p>
+        </div>
+
+        <div class="contact-form">
+            <form action="send_message.php" method="POST">
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone Number" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+</body>
+</html>

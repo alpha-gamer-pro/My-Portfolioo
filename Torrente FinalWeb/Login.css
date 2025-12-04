@@ -1,0 +1,149 @@
+/* Importing Google Fonts - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 15px;
+  background-image: url(840328.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  overflow: hidden;
+}
+
+/* Wrapper with transparency and blur */
+.wrapper {
+  max-width: 500px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15); /* semi-transparent */
+  backdrop-filter: blur(10px); /* subtle blur */
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Title adjustments */
+.wrapper .title {
+  height: 120px;
+  background: rgba(22, 160, 133, 0.6); /* semi-transparent overlay */
+  border-radius: 15px 15px 0 0;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.wrapper form {
+  padding: 25px 35px;
+}
+
+.wrapper form .row {
+  height: 60px;
+  margin-top: 15px;
+  position: relative;
+}
+
+/* Input styling for transparency */
+.wrapper form .row input {
+  height: 100%;
+  width: 100%;
+  outline: none;
+  padding-left: 70px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.25);
+  font-size: 18px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+form .row input:focus {
+  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.35);
+  color: #fff;
+}
+
+form .row input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Icons adjustments */
+.wrapper form .row i {
+  position: absolute;
+  width: 55px;
+  height: 100%;
+  color: #fff;
+  font-size: 22px;
+  background: rgba(22, 160, 133, 0.6);
+  border: 1px solid rgba(22, 160, 133, 0.6);
+  border-radius: 5px 0 0 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper form .pass {
+  margin-top: 12px;
+}
+
+.wrapper form .pass a {
+  color: #e0f7f1;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.wrapper form .pass a:hover {
+  text-decoration: underline;
+}
+
+/* Button adjustments */
+.wrapper form .button input {
+  margin-top: 20px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  background: rgba(22, 160, 133, 0.7);
+  border: 1px solid rgba(22, 160, 133, 0.7);
+  cursor: pointer;
+  padding: 0;
+}
+
+form .button input:hover {
+  background: rgba(22, 160, 133, 0.85);
+}
+
+.wrapper form .signup-link {
+  text-align: center;
+  margin-top: 45px;
+  font-size: 17px;
+}
+
+.wrapper form .signup-link a {
+  color: #e0f7f1;
+  text-decoration: none;
+}
+
+form .signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* Error message styling */
+#error-msg {
+  color: #ff6b6b; /* standout red */
+  margin: 10px 0;
+  font-weight: 500;
+}
